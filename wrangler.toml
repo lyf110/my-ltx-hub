@@ -2,6 +2,12 @@
 compatibility_date = "2026-11-20"
 pages_build_output_dir = "."
 
+
+
+[assets]
+directory = "."
+
+
 [[kv_namespaces]]
 binding = "LTX_KV"
 id = "e4029052347d42af87be62e190076a40"
